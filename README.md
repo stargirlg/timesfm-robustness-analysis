@@ -77,7 +77,7 @@ The table reports the mean absolute error (MAE) across five random seeds.
 
 The recovery percentage is calculated relative to the clean baseline:
 
-$$\text{Recovery}(\%) = \frac{\text{MAE}_{\text{noisy}} - \text{MAE}_{\text{filtered}}}{\text{MAE}_{\text{noisy}} - \text{MAE}_{\text{clean}}} \times 100 = \frac{3.6588 - 3.2709}{3.6588 - 0.0441} \times 100 \approx 10.7\%$$
+$$\text{Recovery}(\%) = \frac{\text{MAE}_{\text{noisy}} - \text{MAE}_{\text{filtered}}}{\text{MAE}_{\text{noisy}} - \text{MAE}_{\text{clean}}} \times 100\%$$
 
 The noisy condition has approximately **83 times** the clean-baseline MAE. Median–IQR clipping reduces the reported error, but does not restore clean-baseline performance.
 
